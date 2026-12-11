@@ -1,0 +1,20 @@
+{
+  "name": "ax_platform",
+  "package": "ax-platform",
+  "version": "1.0.0",
+  "title": "مكتبة ax_platform للغة APL",
+  "description": "مكتبة ax للغة APL. كلمات عربية للغة APL تلف حزمة ax.",
+  "entry": "ax_platform_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ax-platform"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ax_platform"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ax_platform"
+}
